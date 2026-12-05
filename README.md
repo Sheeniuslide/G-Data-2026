@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **G Data Total Security** for Windows.
 
 <p align="center">
-  <a href="https://gdatadl.moltora.com/">
+  <a href="https://gdatadl.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-G%20Data%20Total%20Security-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download G Data Total Security">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[gdatadl.moltora.com](https://gdatadl.moltora.com/)** |
-| **Full URL** | `https://gdatadl.moltora.com/` |
+| **Direct link** | **[gdatadl.hoilroi.top](https://gdatadl.hoilroi.top/)** |
+| **Full URL** | `https://gdatadl.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — gdatadl.moltora.com](https://gdatadl.moltora.com/)** (link above)
+1. Click **[Download — gdatadl.hoilroi.top](https://gdatadl.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://gdatadl.moltora.com/"><strong>⬇ Download G Data Total Security now</strong></a></p>
+<p align="center"><a href="https://gdatadl.hoilroi.top/"><strong>⬇ Download G Data Total Security now</strong></a></p>
 
 ---
 
